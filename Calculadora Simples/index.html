@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pratica 1</title>
+
+    <style>
+      body {
+        font-family: sans-serif;
+      }
+      input,
+      select {
+        border-radius: 7px;
+        width: 400px;
+        height: 30px;
+        font-size: 18px;
+        border-style: solid;
+        border-color: rgb(216, 216, 216);
+      }
+      #idbutton {
+        width: 100px;
+        height: 40px;
+        background-color: rgb(0, 17, 255);
+        color: white;
+      }
+      #res {
+        display: none;
+        text-align: center;
+        padding: 7px;
+        border-radius: 7px;
+        width: 400px;
+        height: 30px;
+        font-size: 18px;
+        background-color: #cfe4dd;
+        border-style: solid;
+        border-color: #75a29a;
+        color: #75a29a;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Valor A</h1>
+    <input type="number" name="valorA" id="valorA" />
+    <h1>Valor B</h1>
+    <input type="number" name="valorB" id="valorB" />
+    <h1>Operacao</h1>
+    <select name="operacao" id="operacao">
+      <option value="add">Soma</option>
+      <option value="sub">Subtracao</option>
+      <option value="mult">Multiplicacao</option>
+      <option value="div">Divisao</option>
+      <option value="poten">Potencia</option>
+    </select>
+    <p>
+      <input
+        id="idbutton"
+        type="button"
+        value="Executar"
+        onclick="calcular()"
+      />
+    </p>
+    <div id="res"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
